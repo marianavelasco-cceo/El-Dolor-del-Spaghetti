@@ -1,0 +1,24 @@
+{
+  "tareas": [
+    {
+      "id": 1773237936231,
+      "titulo": "Hacer tarea de MVC",
+      "completada": false
+    },
+    {
+      "id": 1773238014273,
+      "titulo": "Hacer ejercicio",
+      "completada": false
+    },
+    {
+      "id": 1773238020583,
+      "titulo": "Estudiar Node.js",
+      "completada": false
+    },
+    {
+      "id": 1773238797911,
+      "titulo": "Tarea de topicos web",
+      "completada": false
+    }
+  ]
+}
